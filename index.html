@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduPlay - Puzzle Education</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-shape shape-one"></div>
+    <div class="background-shape shape-two"></div>
+    <div class="background-shape shape-three"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="brand">
+            <div class="brand-icon">🧩</div>
+            <div>
+                <h2>EduPlay</h2>
+                <span>Learn & Play</span>
+            </div>
+        </div>
+
+        <div class="nav-menu">
+            <a href="#home">Home</a>
+            <a href="#game">Puzzle</a>
+            <a href="#about">Tentang</a>
+        </div>
+
+        <div class="nav-badge">
+            ✨ Smart Learning
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="welcome-badge">
+                🎉 Selamat datang di dunia belajar!
+            </div>
+
+            <h1>
+                Belajar Lebih Seru<br>
+                dengan <span>Puzzle Pintar!</span>
+            </h1>
+
+            <p>
+                Asah kemampuan berpikir, latih ingatan,
+                dan temukan pasangan kartu yang sama
+                sambil bermain.
+            </p>
+
+            <a href="#game" class="play-button">
+                🚀 Mulai Bermain
+            </a>
+        </div>
+
+        <div class="hero-illustration">
+            <div class="illustration-circle">
+                <div class="floating-item item-book">📚</div>
+                <div class="floating-item item-bulb">💡</div>
+                <div class="floating-item item-star">⭐</div>
+                <div class="floating-item item-pencil">✏️</div>
+                <div class="main-puzzle">🧩</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Game -->
+    <section class="game-section" id="game">
+
+        <div class="section-title">
+            <div class="section-label">MINI GAME</div>
+            <h2>Memory Puzzle</h2>
+            <p>
+                Selesaikan 100 level dan temukan semua
+                pasangan kartu yang sama!
+            </p>
+        </div>
+
+        <!-- Statistik -->
+        <div class="stats-container">
+
+            <div class="stat-card stat-moves">
+                <div class="stat-icon">👣</div>
+                <div>
+                    <small>Langkah</small>
+                    <h3 id="moves">0</h3>
+                </div>
+            </div>
+
+            <div class="stat-card stat-match">
+                <div class="stat-icon">🧩</div>
+                <div>
+                    <small>Pasangan</small>
+                    <h3 id="matches">0 / 8</h3>
+                </div>
+            </div>
+
+            <div class="stat-card stat-time">
+                <div class="stat-icon">⏱️</div>
+                <div>
+                    <small>Waktu</small>
+                    <h3 id="timer">00:00</h3>
+                </div>
+            </div>
+
+            <div class="stat-card stat-score">
+                <div class="stat-icon">⭐</div>
+                <div>
+                    <small>Skor</small>
+                    <h3 id="score">0</h3>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Area Puzzle -->
+        <div class="game-box">
+
+            <div class="game-header">
+                <div>
+                    <h3>🎮 Area Permainan</h3>
+                    <p>Klik kartu untuk membuka gambar.</p>
+                </div>
+
+                <div class="level-badge" id="level">
+                    LEVEL 1 / 100
+                </div>
+            </div>
+
+            <div class="puzzle-grid" id="puzzle"></div>
+
+            <div class="game-message" id="message"></div>
+
+            <button class="restart-button" id="restart">
+                🔄 Mulai Ulang Permainan
+            </button>
+
+        </div>
+    </section>
+
+    <!-- Tentang -->
+    <section class="about-section" id="about">
+
+        <div class="section-title">
+            <div class="section-label">TENTANG GAME</div>
+            <h2>Kenapa EduPlay?</h2>
+        </div>
+
+        <div class="features">
+
+            <div class="feature-card">
+                <div class="feature-icon purple">🧠</div>
+                <h3>Melatih Ingatan</h3>
+                <p>
+                    Membantu melatih daya ingat dengan
+                    mencari pasangan kartu yang sama.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon pink">🎯</div>
+                <h3>Melatih Fokus</h3>
+                <p>
+                    Melatih konsentrasi dan ketelitian
+                    saat bermain puzzle.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon yellow">📖</div>
+                <h3>Belajar Sambil Bermain</h3>
+                <p>
+                    Menggabungkan permainan dan
+                    pembelajaran agar lebih menyenangkan.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-logo">🧩 EduPlay</div>
+        <p>Belajar, bermain, dan menjadi lebih pintar!</p>
+        <p class="copyright">
+            © 2026 EduPlay Puzzle Education
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
